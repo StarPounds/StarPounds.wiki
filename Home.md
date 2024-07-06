@@ -48,7 +48,7 @@
 
 * Lore
    * Codexes
-   * Races
+   * [Races](https://github.com/ShyDispatch/StarPounds/wiki/Races)
 
 * Hog Diner
    * Shops
