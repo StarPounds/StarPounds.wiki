@@ -43,7 +43,7 @@
        * Dungeons
        * Microdungeons
 
-* Monsters
+* [Monsters](https://github.com/ShyDispatch/StarPounds/wiki/Monsters)
    * Bosses
 
 * Lore
