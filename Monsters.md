@@ -1,5 +1,5 @@
-* Mootants
-   * Floran Mootants
+* [Mootant](#mootant) 
+   * Floran Mootant
 * Fat Hylotl Ghosts
 * Bee Drones
 * Harpies
