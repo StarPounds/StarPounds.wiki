@@ -1,4 +1,4 @@
-* [Mootant](#mootant) 
+* [Mootant](https://github.com/ShyDispatch/StarPounds/wiki/Mootant) 
    * Floran Mootant
 * Fat Hylotl Ghosts
 * Bee Drones
