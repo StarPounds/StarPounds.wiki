@@ -1,3 +1,3 @@
-* [Throgs](https://github.com/ShyDispatch/StarPounds/wiki/Throg)
+* [Throg](https://github.com/ShyDispatch/StarPounds/wiki/Throg)
 
-* [Mootants](https://github.com/ShyDispatch/StarPounds/wiki/MootantRace)
+* [Mootant](https://github.com/ShyDispatch/StarPounds/wiki/MootantRace)
