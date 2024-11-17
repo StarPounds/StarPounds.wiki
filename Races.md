@@ -2,7 +2,7 @@ Races added by the mod Starpounds
 
 * [Throg](https://github.com/ShyDispatch/StarPounds/wiki/Throg)
 
-* [Mootant](https://github.com/ShyDispatch/StarPounds/wiki/MootantRace)
+* [Mootant](https://github.com/ShyDispatch/StarPounds/wiki/Mootant(Race))
 
 ## Supported Modded Races
 
